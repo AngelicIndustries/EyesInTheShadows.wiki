@@ -1,0 +1,5 @@
+- [[Home]]
+- [[Behavior]]
+- [[Configuration]]
+- [[Per-place rules]]
+- [[Resource packs]]
