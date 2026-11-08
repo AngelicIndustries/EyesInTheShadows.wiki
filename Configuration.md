@@ -28,7 +28,6 @@ File: `config/eyesintheshadows.cfg`, also editable in game (Mods, Eyes in the Sh
 | `speedNoAggro` | `0.1` | Speed at no aggro. |
 | `speedFullAggro` | `0.5` | Speed at full aggro. |
 | `eyeBaseAttackDamage` | `1` | Damage when an eye reaches a player, in half hearts. `0` also stops eyes attacking other mobs. |
-| `tickBetweenAttacks` | `40` | Ticks between attacks. No effect in practice: an eye vanishes after attacking. |
 | `watchDistance` | `16` | How close a player must be for looking at an eye to make it vanish. |
 | `fly` | `true` | Eyes match the player's eye height while approaching. |
 
