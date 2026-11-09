@@ -62,7 +62,7 @@ Eyes spawn through the mod's own spawner, around players who aren't in creative.
 | `maxEyesAroundPlayerNormal` / `Midnight` / `Halloween` | `2` / `3` / `5` | Eyes around each player. |
 | `maxTotalEyesPerDimensionNormal` / `Midnight` / `Halloween` | `15` / `15` / `25` | Eyes per dimension. |
 | `dimensionEyeMultipliers` | `Limbo=10` | `dimension=multiplier` on spawn rate and both caps. |
-| `dimensionSpawnNames` | empty | Dimension list. Exact names, no spaces around them. |
+| `dimensionSpawnNames` | empty | Dimension list, by name or ID. |
 | `dimensionListIsWhitelist` | `false` | `true`: eyes spawn only in the listed dimensions. `false`: everywhere but them. |
 | `biomeSpawnNames` | empty | Biome list, plain biome names (no `biome:`), exact. |
 | `biomeListIsWhitelist` | `false` | Same, for biomes. |
@@ -112,7 +112,7 @@ Each player's own setting: the client scales the sounds as they arrive.
 
 | Option | Default | Effect |
 |---|---|---|
-| `printDimensions` / `printBiomes` / `printMobs` / `printPotions` | `false` | Log the names the lists above accept, after startup. |
+| `printDimensions` / `printBiomes` / `printMobs` / `printPotions` | `false` | Log what the lists above accept, after startup: each dimension's name and ID, and the biome, mob and potion names. |
 | `damageFromWet` | `0` | Above 0, eyes vanish in water or rain. |
 | `spawnCycleSpawnWarningTime` | `200` | Log a warning when a spawn cycle takes longer, in milliseconds. |
 | `waveMotionMinAmplitude` / `MaxAmplitude` / `MinSpeed` / `MaxSpeed` | `0.03` / `0.1` / `0.05` / `0.2` | Range of the eyes' bobbing, picked per eye. |

@@ -2,16 +2,16 @@ Several options change the eyes by dimension or biome. All are in `config/eyesin
 
 ## Names
 
-- A **dimension** is its name, as `printDimensions` logs it at startup: `Overworld`, `Nether`, `The End`, `Limbo`.
+- A **dimension** is its name or its numeric ID, as `printDimensions` logs them at startup: `Overworld` or `0`, `Nether` or `-1`, `The End` or `1`, `Limbo` or `-23`. Dimensions that share a name can only be told apart by ID.
 - A **biome** is `biome:` and its name, as `printBiomes` logs it: `biome:Swampland`. It means the biome the player stands in.
 
-Names are exact and case-sensitive. The two spawn lists don't trim spaces either.
+Names are exact and case-sensitive. `biomeSpawnNames` doesn't trim spaces either.
 
 ## Dimension lists
 
 | Option | Entry | Default | Effect |
 |---|---|---|---|
-| `dimensionSpawnNames` + `dimensionListIsWhitelist` | `Nether` | empty, blacklist | Where eyes spawn. |
+| `dimensionSpawnNames` + `dimensionListIsWhitelist` | `Nether` or `-1` | empty, blacklist | Where eyes spawn. |
 | `biomeSpawnNames` + `biomeListIsWhitelist` | `Swampland` (no prefix) | empty, blacklist | Where eyes spawn. |
 | `dimensionEyeMultipliers` | `Limbo=10` | `Limbo=10` | Multiplies the spawn rate and both eye caps. |
 | `dimensionAggroMultipliers` | `Limbo=60` | `Limbo=60` | Multiplies how fast aggro grows. |
@@ -40,7 +40,7 @@ An eye that reaches a player it may neither jumpscare nor hurt just vanishes. A 
 ```
 Overworld=jumpscare
 biome:Plains=jumpscare,hurt
-Nether=approach
+-1=approach
 ```
 
 Touching and looking at eyes still give potion effects; set those with `potionPoolRules`.
