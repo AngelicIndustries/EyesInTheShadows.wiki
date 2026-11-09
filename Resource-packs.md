@@ -14,7 +14,7 @@ All paths are under `assets/eyesintheshadows/`.
 
 ## Sounds
 
-Events in `sounds.json`, all in the neutral category:
+Events in `sounds.json`, all in the hostile category. Each has a volume slider in the config (see [[Configuration]]).
 
 | Event | Plays | Files |
 |---|---|---|

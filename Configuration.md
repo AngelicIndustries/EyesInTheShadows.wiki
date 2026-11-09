@@ -100,13 +100,17 @@ Mob names as `printMobs` lists them.
 
 ## sound_volumes
 
-| Option | Default |
-|---|---|
-| `eyeIdleVolume` | `1` |
-| `eyeDisappearVolume` | `1` |
-| `eyeJumpscareVolume` | `1` |
+Sliders from 0 (silent) to 1 (the sound file's full loudness). Each player sets their own; the client scales the sounds as they arrive. The defaults bring the eyes in line with vanilla's mobs, and all eye sounds also follow the Hostile Creatures volume.
 
-Each player's own setting: the client scales the sounds as they arrive.
+| Option | Default | Sound |
+|---|---|---|
+| `laughVolume` | `0.6` | Giggling. |
+| `disappearVolume` | `0.6` | The screech of an eye vanishing. |
+| `jumpscareVolume` | `1` | The jumpscare's screech. |
+| `glitchedLaughVolume` | `0.5` | Laughs and giggles in `glitchedDimensions`. |
+| `glitchedWhisperVolume` | `0.5` | Whispers there. |
+| `glitchedDisappearVolume` | `0.5` | Sighs and gasps of eyes vanishing there. |
+| `glitchedJumpscareVolume` | `0.6` | The jumpscare there. |
 
 ## misc
 
