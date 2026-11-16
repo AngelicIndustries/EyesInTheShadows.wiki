@@ -51,7 +51,7 @@ Each event draws one effect from a pool:
 
 | Event | Base pool | When |
 |---|---|---|
-| `attack` | `potionNames` | An eye reaches the player (the jumpscare). |
+| `attack` | `potionNames` | An eye reaches the player, with or without the jumpscare. |
 | `collision` | `potionCollisionNames` | The player walks into an active eye. |
 | `look` | `potionLookNames` | The player looks at an eye. |
 

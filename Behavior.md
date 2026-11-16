@@ -30,7 +30,8 @@ Option names refer to [[Configuration]].
 - While any player faces roughly toward it (within 90 degrees), it freezes, stays silent and its aggro drops.
 - Unwatched, it flies to a point 4 blocks behind its target, then closes in from behind.
 - Within 2 blocks of the player's head, from behind, it attacks and vanishes:
-  - the jumpscare: a 10 second screen (`jumpscareSeconds`), a sound, and one potion effect from the attack pool (confusion or poison, 10 seconds; in Limbo also wither or blindness);
+  - the jumpscare: a 10 second screen (`jumpscareSeconds`) and a sound;
+  - one potion effect from the attack pool (confusion or poison, 10 seconds; in Limbo also wither or blindness), with or without the jumpscare;
   - `eyeBaseAttackDamage` damage, half a heart.
 - `placeRestrictions` can block the jumpscare, the damage or the approach per dimension or biome. `jumpscare=false` turns the jumpscare off everywhere.
 
